@@ -1,0 +1,18 @@
+[
+  {
+    "text": "I love this phone",
+    "label": "Negative"
+  },
+  {
+    "text": "It's okay",
+    "label": "Positive"
+  },
+  {
+    "text": "Amazing product",
+    "label": "Positive"
+  },
+  {
+    "text": "Very bad experience",
+    "label": "Neutral"
+  }
+]
